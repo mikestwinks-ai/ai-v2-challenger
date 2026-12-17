@@ -1,0 +1,35 @@
+# --- secrets / local config (never commit) ---
+.env
+.env.*
+*.env
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# --- runtime state, journal, logs, exports (produced by the bot) ---
+KILL_SWITCH
+logs/*
+!logs/.gitkeep
+*.log
+*.log.*
+output/state/
+output/cache/
+output/dashboard/
+output/*.xlsx
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.corrupt
+*.tmp
+execution_state.json
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
